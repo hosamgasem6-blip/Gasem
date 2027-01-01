@@ -171,7 +171,7 @@ export default function App() {
       <aside className={`sidebar ${sidebarOpen ? 'open' : ''}`}>
         <div className="sidebar-brand">
           <div className="sidebar-logo">
-            <img src="/favicon.svg" alt="" width={28} height={28} />
+            <img src="./favicon.svg" alt="" width={28} height={28} />
           </div>
           <div style={{ minWidth: 0 }}>
             <div className="sidebar-brand-title">قاسم للحاويات</div>
